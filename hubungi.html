@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="ms">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hubungi Kami</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background-color: #f5f7fa;
+            color: #333;
+        }
+
+        /* Navbar */
+        nav {
+            background-color: #004d80;
+            padding: 10px 20px;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 0 15px;
+            font-weight: bold;
+        }
+
+        nav a:hover {
+            text-decoration: underline;
+        }
+
+        /* Container */
+        .container {
+            max-width: 600px;
+            margin: 30px auto;
+            background: white;
+            padding: 20px;
+            border-radius: 10px;
+            box-shadow: 0px 4px 12px rgba(0,0,0,0.1);
+        }
+
+        h1 {
+            text-align: center;
+            color: #004d80;
+        }
+
+        /* Form */
+        form {
+            display: flex;
+            flex-direction: column;
+        }
+
+        label {
+            margin-top: 10px;
+            font-weight: bold;
+        }
+
+        input, select, textarea {
+            padding: 8px;
+            margin-top: 5px;
+            border: 1px solid #ccc;
+            border-radius: 5px;
+            font-size: 14px;
+        }
+
+        .checkbox-group, .radio-group {
+            margin-top: 5px;
+        }
+
+        .checkbox-group label, .radio-group label {
+            font-weight: normal;
+            margin-right: 10px;
+        }
+
+        /* Buttons */
+        .form-buttons {
+            margin-top: 15px;
+            display: flex;
+            justify-content: space-between;
+        }
+
+        .form-buttons input {
+            padding: 10px 15px;
+            border: none;
+            color: white;
+            border-radius: 5px;
+            cursor: pointer;
+            font-size: 14px;
+        }
+
+        .btn-submit {
+            background-color: #004d80;
+        }
+
+        .btn-clear {
+            background-color: #888;
+        }
+
+        .btn-submit:hover {
+            background-color: #006bb3;
+        }
+
+        .btn-clear:hover {
+            background-color: #555;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Navbar -->
+    <nav>
+        <a href="index.html">Laman Utama</a>
+        <a href="kursus.html">Kursus</a>
+        <a href="hubungi.html">Hubungi</a>
+        <a href="login.html">Log Masuk</a>
+    </nav>
+
+    <!-- Content -->
+    <div class="container">
+        <h1>Hubungi Kami</h1>
+        <form>
+            <!-- Nama -->
+            <label for="nama">Nama Penuh</label>
+            <input type="text" id="nama" name="nama" placeholder="Masukkan nama anda" required>
+
+            <!-- Email -->
+            <label for="email">Alamat Email</label>
+            <input type="email" id="email" name="email" placeholder="Masukkan email anda" required>
+
+            <!-- Password -->
+            <label for="password">Kata Laluan</label>
+            <input type="password" id="password" name="password" placeholder="Masukkan kata laluan" required>
+
+            <!-- Dropdown -->
+            <label for="kursus">Pilih Kursus</label>
+            <select id="kursus" name="kursus">
+                <option value="">-- Sila Pilih --</option>
+                <option value="web">Pembangunan Web</option>
+                <option value="graphic">Reka Grafik</option>
+                <option value="network">Rangkaian Komputer</option>
+            </select>
+
+            <!-- Radio Button -->
+            <label>Jenis Pertanyaan</label>
+            <div class="radio-group">
+                <label><input type="radio" name="jenis" value="umum" required> Umum</label>
+                <label><input type="radio" name="jenis" value="teknikal"> Teknikal</label>
+                <label><input type="radio" name="jenis" value="lain"> Lain-lain</label>
+            </div>
+
+            <!-- Checkbox -->
+            <label>Maklumat Tambahan</label>
+            <div class="checkbox-group">
+                <label><input type="checkbox" name="newsletter"> Langgan newsletter</label>
+                <label><input type="checkbox" name="syarat" required> Setuju dengan syarat</label>
+            </div>
+
+            <!-- Butang -->
+            <div class="form-buttons">
+                <input type="submit" value="Hantar" class="btn-submit">
+                <input type="reset" value="Clear" class="btn-clear">
+            </div>
+        </form>
+    </div>
+
+</body>
+</html>
